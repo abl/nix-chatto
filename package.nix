@@ -3,11 +3,11 @@
   stdenv,
   fetchurl,
 }: let
-  version = "0.4.26";
+  version = "0.6.2";
 
   hashes = {
-    x86_64-linux = "sha256-uwU4ddExTUDh6x3sGx0tp3X/cyPXavC6EQqN6zYhGFI=";
-    aarch64-linux = "sha256-ZB/Ggb0jA/ulhNGCVQO4N6Smu8JgcSOxXPvi7FrhguE=";
+    x86_64-linux = "sha256-bLvM4c9HPhfDETWsq3aH0Nh27vGBrZ22x6Wtr+CtE/s=";
+    aarch64-linux = "sha256-qht77YOODA7gDtKjrt6F/07KCzFdn1T+6ZkHlj+06dc=";
   };
 
   archSuffix = {
